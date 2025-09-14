@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Mapsscraper - google maps scraper",
-  "version": "3.3",
+  "name": "Mapsscraper - google maps scraper (Premium Free)",
+  "version": "3.3-premium-free",
   "version_name": "3.3",
   "description": "Get the data you need, faster and easier with our Google Maps scraper",
   "background": {
